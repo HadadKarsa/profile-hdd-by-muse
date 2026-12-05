@@ -1,0 +1,539 @@
+{
+  "contact": {
+    "email": "hadadkarsa@gmail.com",
+    "github": "https://github.com/HadadKarsa",
+    "linkedin": "https://www.linkedin.com/in/hadadkarsa"
+  },
+  "en": {
+    "shared": {
+      "skipLink": "Skip to content",
+      "themeToDark": "Dark",
+      "themeToLight": "Light",
+      "menuLabel": "Menu",
+      "copiedToast": "Email copied to clipboard",
+      "footerLoc": "Jakarta Selatan · Pati, Indonesia",
+      "footerGatewayLink": "Gateway"
+    },
+    "gateway": {
+      "title": "Hadad <span class=\"serif-accent\">Karsa</span>",
+      "subtitle": "Infra nerd, ex-barista, weekend tinkerer. Pick a door below.",
+      "quips": [
+        "Hey! Grab an iced coffee and pick a door below.",
+        "Sandang, pangan, papan, token mocin — that's the whole stack.",
+        "From matcha bars in Pati to cloud clusters in Jakarta.",
+        "Light mode for sunlit mornings, dark mode for late-night tinkering."
+      ],
+      "statuses": {
+        "active": "Active",
+        "external": "External",
+        "quick": "Quick card",
+        "soon": "Brewing"
+      },
+      "branches": {
+        "profile": {
+          "title": "Profile & Journey",
+          "description": "Who I am, what's on my desk, and the odd detour from Pati coffee bars to cloud clusters.",
+          "cta": "Open profile"
+        },
+        "github": {
+          "title": "Code & Experiments",
+          "description": "Public repositories, small utilities, and weekend builds on GitHub.",
+          "cta": "Visit GitHub"
+        },
+        "contact": {
+          "title": "Say Hi",
+          "description": "Email and LinkedIn for chill chats, tech banter, or remote collaboration.",
+          "cta": "Quick contact"
+        },
+        "notes": {
+          "title": "Field Notes",
+          "description": "Short, plain-spoken notes on containers, databases, and small lessons learned."
+        },
+        "labs": {
+          "title": "Mini Playground",
+          "description": "Tiny web tools and playful side experiments cooked up in spare time."
+        }
+      },
+      "dialog": {
+        "title": "Say hi to Hadad",
+        "subtitle": "Email is fastest. Always up for infra talk, AI side quests, or good coffee recs.",
+        "copyBtn": "Copy",
+        "openFullProfile": "Go to full profile"
+      }
+    },
+    "profile": {
+      "nav": {
+        "desk": "On the desk",
+        "detour": "The detour",
+        "shelf": "Shelf",
+        "contact": "Say hi",
+        "backGateway": "Back to gateway"
+      },
+      "hero": {
+        "title": "Half iced coffee, <span class=\"serif-accent\">half containers.</span>",
+        "lede": "I'm Hadad — Jakarta Selatan via Pati. Tending container platforms and cloud clusters on weekdays, doing vibe <s>coding</s> config and pour-overs on weekends.",
+        "ctaPrimary": "Say hi",
+        "ctaSecondary": "The detour"
+      },
+      "mottos": [
+        {
+          "text": "Daily essentials: sandang, pangan, papan, token mocin.",
+          "hint": "clothes, food, shelter & PAYG Chinese AI tokens"
+        },
+        {
+          "text": "Used to whisk matcha in Pati; now I untangle YAML in Jakarta.",
+          "hint": "same wrist flick, different spills"
+        },
+        {
+          "text": "Iced coffee first, Grafana alerts second.",
+          "hint": "order of operations matters"
+        },
+        {
+          "text": "Light mode for sunlit mornings, dark mode for late-night tinkering.",
+          "hint": "switch anytime up top"
+        }
+      ],
+      "desk": {
+        "title": "On the desk",
+        "subtitle": "What runs during the 9-to-5, and what stays open after hours.",
+        "clusters": {
+          "containers": {
+            "title": "Containers & Artifacts",
+            "body": "Keeping enterprise clusters and internal registries predictable so teams can ship cleanly."
+          },
+          "cloud": {
+            "title": "Cloud Clusters",
+            "body": "Provisioning and tending managed Kubernetes clusters across AWS and GCP."
+          },
+          "vibeConfig": {
+            "title": "Vibe <s>coding</s> config",
+            "body": "Shipping side builds and infra glue by steering AI prompts, YAML, and dotfiles more than writing boilerplate."
+          },
+          "observability": {
+            "title": "Observability",
+            "body": "Dashboards and automated pings that catch weird spikes before anyone opens a ticket."
+          }
+        },
+        "afterHours": {
+          "heading": "After hours & tinkering",
+          "items": {
+            "ai": {
+              "title": "AI PAYG grind",
+              "body": "Token-budgeted daily ops helpers on pay-as-you-go APIs — a.k.a. \"token mocin\" fuel."
+            },
+            "coffee": {
+              "title": "Coffee habit",
+              "body": "Iced coffee and pour-overs, a habit carried straight from my barista days in Pati."
+            },
+            "sideBuilds": {
+              "title": "Side builds",
+              "body": "Tiny web tools and weekend rabbit holes parked over on <a href=\"https://github.com/HadadKarsa\" target=\"_blank\" rel=\"noopener noreferrer\">/github</a>."
+            },
+            "availability": {
+              "title": "Availability",
+              "body": "Open to remote collaboration, infra chats, and friendly tech banter."
+            }
+          }
+        }
+      },
+      "detour": {
+        "title": "The detour",
+        "subtitle": "Not a straight line from Pati to Jakarta, and honestly better for it.",
+        "filters": {
+          "core": "2024–Now",
+          "early": "2021–2023 Detour",
+          "all": "Full 2021–2026"
+        },
+        "teaser": "Before cloud clusters: 8 stops from matcha bars in Pati to Bangkit ML",
+        "pivot": "Before 2024 · The Pati to Jakarta detour (8 stops)",
+        "roles": {
+          "platformEngineer": {
+            "date": "Jan 2026 – present",
+            "title": "Platform Engineer",
+            "org": "PT Bank Rakyat Indonesia · Containerisation & hybrid-cloud infrastructure",
+            "bullets": [
+              "Running enterprise Red Hat OpenShift and Kubernetes environments across on-premise and hybrid-cloud setups.",
+              "Provisioning and maintaining managed clusters on AWS EKS and GCP GKE.",
+              "Operating Nexus Repository and cluster image registries so deployments pull clean artifacts reliably."
+            ]
+          },
+          "bflpIt": {
+            "date": "Apr 2025 – present",
+            "title": "BRILiaN Future Leader Program (BFLP IT)",
+            "org": "PT Bank Rakyat Indonesia",
+            "body": "Joined as a Junior Manager through the company's IT leadership development track."
+          },
+          "databaseEngineer": {
+            "date": "May 2024 – Apr 2025",
+            "title": "Database Engineer",
+            "org": "PT Bank Rakyat Indonesia · Associate IT Project Officer, Database Administration Operations",
+            "bullets": [
+              "Kept MySQL, MS SQL Server, PostgreSQL, Oracle DB, and Redis responsive for mission-critical apps.",
+              "Built centralised Prometheus and Grafana dashboards wired to automated Telegram alerting.",
+              "Handled replication, failover drills, routine health checks, and query tuning under heavy concurrency."
+            ]
+          },
+          "dbaIntern": {
+            "date": "Feb – May 2024",
+            "title": "IT Database Administrator (Intern)",
+            "org": "PT Bank Rakyat Indonesia · IT Project Intern, Database Administrator",
+            "body": "Finished intensive DBA training before stepping into daily production operations with mentors and contributing to internal database ops projects."
+          },
+          "idcamp": {
+            "date": "Sep – Dec 2023",
+            "title": "Data Scientist Participant",
+            "org": "Indosat Ooredoo Hutchison Digital Camp (IDCamp 2023)",
+            "body": "Completed self-paced study along the Data Scientist track."
+          },
+          "bangkit": {
+            "date": "Feb – Jul 2023",
+            "title": "Machine Learning Participant",
+            "org": "Bangkit Academy (Google, Tokopedia, Gojek, Traveloka)",
+            "body": "Graduated into the Bangkit Alumni Network after an intensive ML track, capstone pitching with advisors, and TensorFlow certification prep."
+          },
+          "rakamin": {
+            "date": "Jan – Feb 2023",
+            "title": "Learning Design Operator",
+            "org": "Rakamin Academy · Freelance",
+            "body": "Designed the internship syllabus and learning goals for a data entry and reporting engineer track at Jubelio."
+          },
+          "telus": {
+            "date": "Sep – Dec 2022",
+            "title": "Search Engine Evaluator",
+            "org": "TELUS International AI Data Solutions · Freelance",
+            "body": "Independent contractor rating search relevance and result quality."
+          },
+          "auroraCoffee": {
+            "date": "May – Jul 2022",
+            "title": "Barista & Cashier",
+            "org": "Aurora Coffee Food & Beverage · Blaru, Pati",
+            "body": "Daily drink prep, counter service, and cash handling during busy shifts."
+          },
+          "amazonGarden": {
+            "date": "Apr 2022",
+            "title": "Staff Export Intern",
+            "org": "Amazon Garden · Blaru, Pati",
+            "body": "Consolidated buyer and supplier records into a database, researched derivative coconut products, and helped with export paperwork."
+          },
+          "diskominfoPati": {
+            "date": "Feb – Mar 2022",
+            "title": "Web Developer Intern",
+            "org": "Dinas Komunikasi dan Informatika, Kabupaten Pati",
+            "body": "Led a team of three building a web project for the regency's communications office."
+          },
+          "kujiraMatcha": {
+            "date": "May – Dec 2021",
+            "title": "Barista",
+            "org": "Kujira Matcha Pati",
+            "body": "Front-of-house drinks and hospitality in Pati, where the iced coffee habit stuck for good."
+          }
+        }
+      },
+      "shelf": {
+        "title": "The shelf",
+        "subtitle": "Degrees, one published paper, certificates, and quick basics.",
+        "education": {
+          "heading": "Education",
+          "umk": "Bachelor's degree, Information Systems (Sistem Informasi)",
+          "bangkitWhen": "Feb – Jul 2023",
+          "bangkit": "Alumnus, Machine Learning path",
+          "sma": "MIPA (science stream)"
+        },
+        "paperAndCerts": {
+          "heading": "Paper & certs",
+          "paperBody": "Published paper using a C4.5 decision tree to predict tourist visits, written during my ML chapter.",
+          "cert1": "Google IT Automation with Python",
+          "cert2": "Certificate of completion"
+        },
+        "specs": {
+          "heading": "Quick specs & languages",
+          "languages": {
+            "label": "Languages",
+            "value": "Bahasa Indonesia (native) · English (professional working proficiency)"
+          },
+          "base": {
+            "label": "Base",
+            "value": "Jakarta Selatan, originally from Pati, Central Java"
+          },
+          "workingStyle": {
+            "label": "Working style",
+            "value": "Remote-friendly, async-first, happy to jump in for infra talk or small builds"
+          }
+        }
+      },
+      "contact": {
+        "title": "Drop a note",
+        "subtitle": "Email is fastest. Always up for infra talk, AI side quests, or coffee recs.",
+        "copyBtn": "Copy",
+        "backToGateway": "Back to gateway",
+        "replyNote": "Usually replies between deployments and coffee refills."
+      }
+    }
+  },
+  "id": {
+    "shared": {
+      "skipLink": "Loncat ke konten",
+      "themeToDark": "Gelap",
+      "themeToLight": "Terang",
+      "menuLabel": "Menu",
+      "copiedToast": "Email berhasil disalin",
+      "footerLoc": "Jakarta Selatan · Pati, Indonesia",
+      "footerGatewayLink": "Beranda"
+    },
+    "gateway": {
+      "title": "Hadad <span class=\"serif-accent\">Karsa</span>",
+      "subtitle": "Anak infra, mantan barista, hobi ngulik receh. Pilih pintu di bawah.",
+      "quips": [
+        "Halo! Ambil es kopi dulu, lalu pilih pintu di bawah.",
+        "Sandang, pangan, papan, token mocin — udah, itu aja spek hidupnya.",
+        "Dari bar matcha di Pati sampai ngurus cluster di Jakarta.",
+        "Mode terang buat pagi santai, mode gelap buat ngulik tengah malam."
+      ],
+      "statuses": {
+        "active": "Aktif",
+        "external": "Eksternal",
+        "quick": "Kartu cepat",
+        "soon": "Lagi dimasak"
+      },
+      "branches": {
+        "profile": {
+          "title": "Profil & Perjalanan",
+          "description": "Tentang aku, yang lagi di meja kerja, dan rute muter-muter dari kedai kopi Pati sampai cluster cloud.",
+          "cta": "Buka profil"
+        },
+        "github": {
+          "title": "Kode & Eksperimen",
+          "description": "Repositori publik, utilitas kecil, dan proyek iseng akhir pekan di GitHub.",
+          "cta": "Buka GitHub"
+        },
+        "contact": {
+          "title": "Sapa Aku",
+          "description": "Email dan LinkedIn buat ngobrol santai, bahas teknologi, atau kolaborasi remote.",
+          "cta": "Kontak cepat"
+        },
+        "notes": {
+          "title": "Catatan Ringkas",
+          "description": "Tulisan pendek seputar container, database, dan hal-hal menarik yang ditemui."
+        },
+        "labs": {
+          "title": "Mini Playground",
+          "description": "Alat web mungil dan eksperimen seru yang lagi dimasak di waktu luang."
+        }
+      },
+      "dialog": {
+        "title": "Ngobrol bareng Hadad",
+        "subtitle": "Paling cepat lewat email. Santai aja buat bahas infra, ngulik AI, atau rekomendasi kopi.",
+        "copyBtn": "Salin",
+        "openFullProfile": "Buka halaman profil"
+      }
+    },
+    "profile": {
+      "nav": {
+        "desk": "Lagi di meja",
+        "detour": "Rute muter",
+        "shelf": "Rak catatan",
+        "contact": "Ngobrol",
+        "backGateway": "Kembali ke beranda"
+      },
+      "hero": {
+        "title": "Setengah es kopi, <span class=\"serif-accent\">setengah container.</span>",
+        "lede": "Aku Hadad — Jakarta Selatan asal Pati. Hari kerja ngurus platform container dan cluster cloud, di luar jam kerja sibuk vibe <s>coding</s> config sambil seduh kopi.",
+        "ctaPrimary": "Ngobrol yuk",
+        "ctaSecondary": "Rute muter-muter"
+      },
+      "mottos": [
+        {
+          "text": "Kebutuhan pokok: sandang, pangan, papan, token mocin.",
+          "hint": "PAYG DeepSeek / Qwen tiap hari"
+        },
+        {
+          "text": "Dulu ngaduk matcha di Pati, sekarang ngaduk YAML di Jakarta.",
+          "hint": "beda gelas, sama-sama bikin melek"
+        },
+        {
+          "text": "Es kopi dulu, baru cek Grafana.",
+          "hint": "urutan kerja yang benar"
+        },
+        {
+          "text": "Mode terang buat pagi santai, mode gelap buat ngulik tengah malam.",
+          "hint": "tinggal ganti tombol di atas"
+        }
+      ],
+      "desk": {
+        "title": "Lagi di meja",
+        "subtitle": "Yang jalan pas jam kerja, dan yang tetap kebuka di luar jam kantor.",
+        "clusters": {
+          "containers": {
+            "title": "Container & Artefak",
+            "body": "Menjaga cluster enterprise dan registry internal tetap rapi supaya tim lain bisa rilis tanpa drama."
+          },
+          "cloud": {
+            "title": "Cluster Cloud",
+            "body": "Menyiapkan dan merawat managed Kubernetes di AWS dan GCP."
+          },
+          "vibeConfig": {
+            "title": "Vibe <s>coding</s> config",
+            "body": "Bikin side-project dan skrip infra lewat ngarahin prompt AI, YAML, dan dotfile ketimbang ngetik boilerplate dari nol."
+          },
+          "observability": {
+            "title": "Observabilitas",
+            "body": "Dashboard dan alert otomatis biar anomali ketahuan duluan sebelum ada tiket masuk."
+          }
+        },
+        "afterHours": {
+          "heading": "Di luar jam kerja",
+          "items": {
+            "ai": {
+              "title": "Ngulik AI PAYG",
+              "body": "Asisten ops harian hemat kuota pakai API bayar-sesuai-pakai — alias bensin \"token mocin\"."
+            },
+            "coffee": {
+              "title": "Kebiasaan ngopi",
+              "body": "Es kopi dan pour-over, kebiasaan lama yang kebawa dari zaman jadi barista di Pati."
+            },
+            "sideBuilds": {
+              "title": "Proyek sampingan",
+              "body": "Alat web mungil dan eksperimen akhir pekan yang numpang di <a href=\"https://github.com/HadadKarsa\" target=\"_blank\" rel=\"noopener noreferrer\">/github</a>."
+            },
+            "availability": {
+              "title": "Ketersediaan",
+              "body": "Terbuka buat kolaborasi remote, diskusi infra, atau ngobrol santai soal teknologi."
+            }
+          }
+        }
+      },
+      "detour": {
+        "title": "Rute muter-muter",
+        "subtitle": "Bukan garis lurus dari Pati ke Jakarta, dan justru itu serunya.",
+        "filters": {
+          "core": "2024–Sekarang",
+          "early": "2021–2023 Muter",
+          "all": "Lengkap 2021–2026"
+        },
+        "teaser": "Sebelum ngurus cluster: 8 singgahan dari bar matcha di Pati sampai Bangkit ML",
+        "pivot": "Sebelum 2024 · Rute Pati ke Jakarta (8 singgahan)",
+        "roles": {
+          "platformEngineer": {
+            "date": "Jan 2026 – sekarang",
+            "title": "Platform Engineer",
+            "org": "PT Bank Rakyat Indonesia · Kontainerisasi & infrastruktur hybrid-cloud",
+            "bullets": [
+              "Mengelola lingkungan Red Hat OpenShift dan Kubernetes skala enterprise, baik on-premise maupun hybrid-cloud.",
+              "Menyediakan dan merawat managed cluster di AWS EKS dan GCP GKE.",
+              "Mengoperasikan Nexus Repository dan image registry internal supaya setiap deployment selalu dapat artefak yang bersih."
+            ]
+          },
+          "bflpIt": {
+            "date": "Apr 2025 – sekarang",
+            "title": "BRILiaN Future Leader Program (BFLP IT)",
+            "org": "PT Bank Rakyat Indonesia",
+            "body": "Bergabung sebagai Junior Manager lewat jalur pengembangan calon pemimpin IT."
+          },
+          "databaseEngineer": {
+            "date": "Mei 2024 – Apr 2025",
+            "title": "Database Engineer",
+            "org": "PT Bank Rakyat Indonesia · Associate IT Project Officer, Database Administration Operations",
+            "bullets": [
+              "Menjaga MySQL, MS SQL Server, PostgreSQL, Oracle DB, dan Redis tetap responsif untuk aplikasi kritikal.",
+              "Membangun dashboard Prometheus dan Grafana terpusat yang nyambung ke alert Telegram otomatis.",
+              "Menangani replikasi, latihan failover, pengecekan rutin, dan tuning query saat konkurensi tinggi."
+            ]
+          },
+          "dbaIntern": {
+            "date": "Feb – Mei 2024",
+            "title": "IT Database Administrator (Magang)",
+            "org": "PT Bank Rakyat Indonesia · IT Project Intern, Database Administrator",
+            "body": "Menyelesaikan pelatihan DBA intensif sebelum masuk ke operasional produksi harian bareng mentor dan ikut proyek operasional database internal."
+          },
+          "idcamp": {
+            "date": "Sep – Des 2023",
+            "title": "Peserta Data Scientist",
+            "org": "Indosat Ooredoo Hutchison Digital Camp (IDCamp 2023)",
+            "body": "Menyelesaikan pembelajaran mandiri pada jalur Data Scientist secara daring."
+          },
+          "bangkit": {
+            "date": "Feb – Jul 2023",
+            "title": "Peserta Machine Learning",
+            "org": "Bangkit Academy (Google, Tokopedia, Gojek, Traveloka)",
+            "body": "Lulus masuk Bangkit Alumni Network setelah jalur ML intensif, pitching capstone bareng advisor, dan persiapan sertifikasi TensorFlow."
+          },
+          "rakamin": {
+            "date": "Jan – Feb 2023",
+            "title": "Learning Design Operator",
+            "org": "Rakamin Academy · Freelance",
+            "body": "Merancang silabus magang dan target belajar untuk peran data entry dan reporting engineer di Jubelio."
+          },
+          "telus": {
+            "date": "Sep – Des 2022",
+            "title": "Search Engine Evaluator",
+            "org": "TELUS International AI Data Solutions · Freelance",
+            "body": "Kontraktor independen yang menilai relevansi dan kualitas hasil pencarian."
+          },
+          "auroraCoffee": {
+            "date": "Mei – Jul 2022",
+            "title": "Barista & Kasir",
+            "org": "Aurora Coffee Food & Beverage · Blaru, Pati",
+            "body": "Meracik minuman harian, melayani pelanggan di bar, dan pegang kasir saat jam ramai."
+          },
+          "amazonGarden": {
+            "date": "Apr 2022",
+            "title": "Magang Staf Ekspor",
+            "org": "Amazon Garden · Blaru, Pati",
+            "body": "Merapikan data buyer dan supplier ke dalam database, riset produk turunan kelapa, dan bantu dokumen ekspor."
+          },
+          "diskominfoPati": {
+            "date": "Feb – Mar 2022",
+            "title": "Magang Web Developer",
+            "org": "Dinas Komunikasi dan Informatika, Kabupaten Pati",
+            "body": "Memimpin tim bertiga membangun proyek web untuk Diskominfo kabupaten."
+          },
+          "kujiraMatcha": {
+            "date": "Mei – Des 2021",
+            "title": "Barista",
+            "org": "Kujira Matcha Pati",
+            "body": "Menyiapkan minuman dan jaga bar di Pati, awal mula kebiasaan minum es kopi sampai sekarang."
+          }
+        }
+      },
+      "shelf": {
+        "title": "Rak catatan",
+        "subtitle": "Pendidikan, satu publikasi, sertifikat, dan info singkat.",
+        "education": {
+          "heading": "Pendidikan",
+          "umk": "Sarjana Sistem Informasi",
+          "bangkitWhen": "Feb – Jul 2023",
+          "bangkit": "Alumni, jalur Machine Learning",
+          "sma": "Jurusan MIPA"
+        },
+        "paperAndCerts": {
+          "heading": "Publikasi & sertifikat",
+          "paperBody": "Paper yang memakai metode decision tree C4.5 untuk memprediksi potensi kunjungan wisatawan, ditulis waktu masih ngulik ML.",
+          "cert1": "Google IT Automation with Python",
+          "cert2": "Sertifikat kelulusan"
+        },
+        "specs": {
+          "heading": "Info singkat & bahasa",
+          "languages": {
+            "label": "Bahasa",
+            "value": "Bahasa Indonesia (penutur asli) · Bahasa Inggris (profesional)"
+          },
+          "base": {
+            "label": "Domisili",
+            "value": "Jakarta Selatan, aslinya dari Pati, Jawa Tengah"
+          },
+          "workingStyle": {
+            "label": "Gaya kerja",
+            "value": "Ramah remote, nyaman async, senang diajak bahas infra atau proyek kecil"
+          }
+        }
+      },
+      "contact": {
+        "title": "Ngobrol yuk",
+        "subtitle": "Paling cepat lewat email. Santai aja buat bahas infra, ngulik AI, atau rekomendasi kopi.",
+        "copyBtn": "Salin",
+        "backToGateway": "Kembali ke beranda",
+        "replyNote": "Biasanya balas di sela deployment dan isi ulang kopi."
+      }
+    }
+  }
+}

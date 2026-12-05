@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-content="../content.json">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Hadad Karsa — Platform &amp; Infrastructure Engineer</title>
+  <meta name="description" content="Personal studio desk of Hadad Karsa. Ex-barista keeping clusters upright, fueled by iced coffee and cheap AI tokens. Based in Jakarta Selatan, from Pati.">
+  <link rel="canonical" href="https://hddkrsa.my.id/profile/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://hddkrsa.my.id/profile/">
+  <meta property="og:title" content="Hadad Karsa — Platform &amp; Infrastructure Engineer">
+  <meta property="og:description" content="Ex-barista keeping clusters upright, fueled by iced coffee and cheap AI tokens. Desk stack, 2021–2026 detour, shelf, and contact.">
+  <meta property="og:image" content="https://hddkrsa.my.id/assets/img/hadad-studio-desk.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hadad Karsa — Platform &amp; Infrastructure Engineer">
+  <meta name="twitter:description" content="Ex-barista keeping clusters upright, fueled by iced coffee and cheap AI tokens. Desk stack, 2021–2026 detour, shelf, and contact.">
+  <meta name="twitter:image" content="https://hddkrsa.my.id/assets/img/hadad-studio-desk.jpg">
+  <meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101622" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/jpeg" href="../assets/img/hadad-ghibli-badge.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem("hk-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch(e){}
+    })();
+  </script>
+</head>
+<body class="page-profile">
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand-mark" href="../index.html">
+        <img src="../assets/img/hadad-ghibli-badge.jpg" alt="" width="30" height="30">
+        <span>hddkrsa<span class="brand-italic">.my.id</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#desk" data-i18n="navDesk">On the desk</a>
+        <a href="#detour" data-i18n="navDetour">The detour</a>
+        <a href="#shelf" data-i18n="navShelf">Shelf</a>
+        <a href="#contact" data-i18n="navContact">Say hi</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div class="ctrl-group" role="group" aria-label="Language">
+          <button type="button" class="ctrl-btn" id="lang-en" aria-pressed="true">EN</button>
+          <button type="button" class="ctrl-btn" id="lang-id" aria-pressed="false">ID</button>
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-icon-moon width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg data-icon-sun style="display:none" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span data-theme-label>Dark</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          <span data-i18n="menuLabel">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#desk"><span data-i18n="navDesk">On the desk</span><span aria-hidden="true">→</span></a>
+      <a href="#detour"><span data-i18n="navDetour">The detour</span><span aria-hidden="true">→</span></a>
+      <a href="#shelf"><span data-i18n="navShelf">Shelf</span><span aria-hidden="true">→</span></a>
+      <a href="#contact"><span data-i18n="navContact">Say hi</span><span aria-hidden="true">→</span></a>
+      <a href="../index.html"><span data-i18n="backGateway">Back to gateway</span><span aria-hidden="true">↖</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- BEAT 1: HERO STUDIO + INTERACTIVE DESK MOTTO -->
+    <section class="profile-hero" aria-labelledby="profile-heading">
+      <div class="wrap">
+        <div class="profile-hero-centered">
+          <h1 class="profile-h1 enter enter-d1" id="profile-heading" data-i18n="pHeroTitle">Half iced coffee, <span class="serif-accent">half containers.</span></h1>
+          <p class="profile-lede enter enter-d1" data-i18n="pLede">I'm Hadad — Jakarta Selatan via Pati. Tending container platforms and cloud clusters on weekdays, doing vibe <s>coding</s> config and pour-overs on weekends.</p>
+
+          <div class="motto-wrap enter enter-d2">
+            <button type="button" class="motto-chip" id="motto-btn" aria-label="Shuffle desk motto">
+              <span class="motto-pin" aria-hidden="true"></span>
+              <span class="motto-body" aria-live="polite">
+                <span class="motto-line" id="motto-line">Daily essentials: sandang, pangan, papan, token mocin.</span>
+                <span class="motto-hint" id="motto-hint">clothes, food, shelter &amp; PAYG Chinese AI tokens</span>
+              </span>
+              <span class="motto-shuffle" aria-hidden="true">↻</span>
+            </button>
+          </div>
+
+          <div class="profile-emblem-wrap enter enter-d2">
+            <figure class="profile-emblem">
+              <span class="emblem-ring-orbit" aria-hidden="true">
+                <span class="emblem-ring"></span>
+              </span>
+              <span class="emblem-frame">
+                <img src="../assets/img/hadad-ghibli-badge.jpg" alt="Studio Ghibli style cartoon portrait of Hadad Karsa wearing glasses, a cloth face mask, and holding iced coffee" width="320" height="320">
+              </span>
+            </figure>
+          </div>
+
+          <div class="hero-actions enter enter-d3">
+            <a class="btn btn-primary" href="#contact" data-i18n="pCtaPrimary">Say hi</a>
+            <a class="btn-jump" href="#detour"><span data-i18n="pCtaSecondary">The detour</span> <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 2: ON THE DESK (ASYMMETRIC 60/40 SPLIT) -->
+    <section id="desk" class="p-section" aria-labelledby="desk-heading">
+      <div class="wrap">
+        <div class="beat-intro">
+          <h2 class="beat-heading" id="desk-heading" data-i18n="secDeskTitle">On the desk</h2>
+          <p class="beat-sub" data-i18n="secDeskSub">What runs during the 9-to-5, and what stays open after hours.</p>
+        </div>
+
+        <div class="desk-split">
+          <!-- Left 60%: Borderless 2x2 Day-to-Day Systems Matrix -->
+          <div class="desk-matrix">
+            <article class="desk-cluster">
+              <h3 data-i18n="d1Title">Containers &amp; Artifacts</h3>
+              <p data-i18n="d1Body">Keeping enterprise clusters and internal registries predictable so teams can ship cleanly.</p>
+              <div class="tool-tags">
+                <span class="tool-tag">Red Hat OpenShift</span>
+                <span class="tool-tag">Kubernetes</span>
+                <span class="tool-tag">Nexus</span>
+                <span class="tool-tag">Image registries</span>
+              </div>
+            </article>
+
+            <article class="desk-cluster">
+              <h3 data-i18n="d2Title">Cloud Clusters</h3>
+              <p data-i18n="d2Body">Provisioning and tending managed Kubernetes clusters across AWS and GCP.</p>
+              <div class="tool-tags">
+                <span class="tool-tag">AWS EKS</span>
+                <span class="tool-tag">GCP GKE</span>
+                <span class="tool-tag">IaC</span>
+              </div>
+            </article>
+
+            <article class="desk-cluster">
+              <h3 data-i18n="profile.desk.clusters.vibeConfig.title">Vibe <s>coding</s> config</h3>
+              <p data-i18n="profile.desk.clusters.vibeConfig.body">Shipping side builds and infra glue by steering AI prompts, YAML, and dotfiles more than writing boilerplate.</p>
+              <div class="tool-tags">
+                <span class="tool-tag">YAML</span>
+                <span class="tool-tag">Prompts</span>
+                <span class="tool-tag">DeepSeek / Qwen</span>
+                <span class="tool-tag">Side glue</span>
+              </div>
+            </article>
+
+            <article class="desk-cluster">
+              <h3 data-i18n="d4Title">Observability</h3>
+              <p data-i18n="d4Body">Dashboards and automated pings that catch weird spikes before anyone opens a ticket.</p>
+              <div class="tool-tags">
+                <span class="tool-tag">Prometheus</span>
+                <span class="tool-tag">Grafana</span>
+                <span class="tool-tag">Telegram alerts</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right 40%: Tinted After-Hours Studio Notes Card -->
+          <aside class="after-hours-card" aria-labelledby="ah-heading">
+            <h3 class="ah-title" id="ah-heading" data-i18n="ahHeading">After hours &amp; tinkering</h3>
+            <ul class="ah-list">
+              <li>
+                <strong data-i18n="ah1Title">AI PAYG grind</strong>
+                <p data-i18n="ah1Body">Token-budgeted daily ops helpers on pay-as-you-go APIs — a.k.a. "token mocin" fuel.</p>
+              </li>
+              <li>
+                <strong data-i18n="ah2Title">Coffee habit</strong>
+                <p data-i18n="ah2Body">Iced coffee and pour-overs, a habit carried straight from my barista days in Pati.</p>
+              </li>
+              <li>
+                <strong data-i18n="ah3Title">Side builds</strong>
+                <p data-i18n="ah3Body">Tiny web tools and weekend rabbit holes parked over on <a href="https://github.com/HadadKarsa" target="_blank" rel="noopener noreferrer">/github</a>.</p>
+              </li>
+              <li>
+                <strong class="ah-avail"><i class="live-indicator" aria-hidden="true"></i><span data-i18n="ah4Title">Availability</span></strong>
+                <p data-i18n="ah4Body">Open to remote collaboration, infra chats, and friendly tech banter.</p>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 3: THE DETOUR (2-CHAPTER INTERACTIVE LEDGER) -->
+    <section id="detour" class="p-section p-section-tinted" aria-labelledby="detour-heading">
+      <div class="wrap">
+        <div class="detour-head" id="detour-top">
+          <div>
+            <h2 class="beat-heading" id="detour-heading" data-i18n="secDetourTitle">The detour</h2>
+            <p class="beat-sub" data-i18n="secDetourSub">Not a straight line from Pati to Jakarta, and honestly better for it.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter journey chapters">
+            <button type="button" class="filter-tab" data-journey-filter="core" aria-pressed="true" data-i18n="fltCore">2024–Now</button>
+            <button type="button" class="filter-tab" data-journey-filter="early" aria-pressed="false" data-i18n="fltEarly">2021–2023 Detour</button>
+            <button type="button" class="filter-tab" data-journey-filter="all" aria-pressed="false" data-i18n="fltAll">Full 2021–2026</button>
+          </div>
+        </div>
+
+        <div class="detour-ledger">
+          <!-- CHAPTER 1: 2024–NOW (4 CORE BRI ROLES, DEFAULT VISIBLE) -->
+          <article class="d-row is-current" data-era="core">
+            <div class="d-when">
+              <span class="j-date" data-i18n="j1Date">Jan 2026 – present</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j1Title">Platform Engineer</h3>
+              <p class="j-org" data-i18n="j1Org">PT Bank Rakyat Indonesia · Containerisation &amp; hybrid-cloud infrastructure</p>
+              <ul class="j-bullets">
+                <li data-i18n="j1a">Running enterprise Red Hat OpenShift and Kubernetes environments across on-premise and hybrid-cloud setups.</li>
+                <li data-i18n="j1b">Provisioning and maintaining managed clusters on AWS EKS and GCP GKE.</li>
+                <li data-i18n="j1c">Operating Nexus Repository and cluster image registries so deployments pull clean artifacts reliably.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="d-row is-current" data-era="core">
+            <div class="d-when">
+              <span class="j-date" data-i18n="j2Date">Apr 2025 – present</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j2Title">BRILiaN Future Leader Program (BFLP IT)</h3>
+              <p class="j-org" data-i18n="j2Org">PT Bank Rakyat Indonesia</p>
+              <p class="j-body" data-i18n="j2Body">Joined as a Junior Manager through the company's IT leadership development track.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="core">
+            <div class="d-when">
+              <span class="j-date" data-i18n="j3Date">May 2024 – Apr 2025</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j3Title">Database Engineer</h3>
+              <p class="j-org" data-i18n="j3Org">PT Bank Rakyat Indonesia · Associate IT Project Officer, Database Administration Operations</p>
+              <ul class="j-bullets">
+                <li data-i18n="j3a">Kept MySQL, MS SQL Server, PostgreSQL, Oracle DB, and Redis responsive for mission-critical apps.</li>
+                <li data-i18n="j3b">Built centralised Prometheus and Grafana dashboards wired to automated Telegram alerting.</li>
+                <li data-i18n="j3c">Handled replication, failover drills, routine health checks, and query tuning under heavy concurrency.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="core">
+            <div class="d-when">
+              <span class="j-date" data-i18n="j4Date">Feb – May 2024</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j4Title">IT Database Administrator (Intern)</h3>
+              <p class="j-org" data-i18n="j4Org">PT Bank Rakyat Indonesia · IT Project Intern, Database Administrator</p>
+              <p class="j-body" data-i18n="j4Body">Finished intensive DBA training before stepping into daily production operations with mentors and contributing to internal database ops projects.</p>
+            </div>
+          </article>
+
+          <!-- INTERACTIVE TEASER AT FOOT OF CHAPTER 1 (VISIBLE ONLY ON "core" FILTER) -->
+          <div class="detour-teaser-wrap" id="detour-teaser-wrap">
+            <button type="button" class="detour-teaser" id="open-detour-btn">
+              <span data-i18n="detourTeaser">Before cloud clusters: 8 stops from matcha bars in Pati to Bangkit ML</span>
+              <span class="arrow-shift" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <!-- CHAPTER DIVIDER (VISIBLE ONLY ON "all" FILTER) -->
+          <div class="j-pivot" id="journey-pivot" hidden data-i18n="jPivot">Before 2024 · The Pati to Jakarta detour (8 stops)</div>
+
+          <!-- CHAPTER 2: 2021–2023 (8 EARLY STOPS, HIDDEN BY DEFAULT) -->
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j5Date">Sep – Dec 2023</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j5Title">Data Scientist Participant</h3>
+              <p class="j-org" data-i18n="j5Org">Indosat Ooredoo Hutchison Digital Camp (IDCamp 2023)</p>
+              <p class="j-body" data-i18n="j5Body">Completed self-paced study along the Data Scientist track.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j6Date">Feb – Jul 2023</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j6Title">Machine Learning Participant</h3>
+              <p class="j-org" data-i18n="j6Org">Bangkit Academy (Google, Tokopedia, Gojek, Traveloka)</p>
+              <p class="j-body" data-i18n="j6Body">Graduated into the Bangkit Alumni Network after an intensive ML track, capstone pitching with advisors, and TensorFlow certification prep.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j7Date">Jan – Feb 2023</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j7Title">Learning Design Operator</h3>
+              <p class="j-org" data-i18n="j7Org">Rakamin Academy · Freelance</p>
+              <p class="j-body" data-i18n="j7Body">Designed the internship syllabus and learning goals for a data entry and reporting engineer track at Jubelio.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j8Date">Sep – Dec 2022</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j8Title">Search Engine Evaluator</h3>
+              <p class="j-org" data-i18n="j8Org">TELUS International AI Data Solutions · Freelance</p>
+              <p class="j-body" data-i18n="j8Body">Independent contractor rating search relevance and result quality.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j9Date">May – Jul 2022</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j9Title">Barista &amp; Cashier</h3>
+              <p class="j-org" data-i18n="j9Org">Aurora Coffee Food &amp; Beverage · Blaru, Pati</p>
+              <p class="j-body" data-i18n="j9Body">Daily drink prep, counter service, and cash handling during busy shifts.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j10Date">Apr 2022</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j10Title">Staff Export Intern</h3>
+              <p class="j-org" data-i18n="j10Org">Amazon Garden · Blaru, Pati</p>
+              <p class="j-body" data-i18n="j10Body">Consolidated buyer and supplier records into a database, researched derivative coconut products, and helped with export paperwork.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j11Date">Feb – Mar 2022</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j11Title">Web Developer Intern</h3>
+              <p class="j-org" data-i18n="j11Org">Dinas Komunikasi dan Informatika, Kabupaten Pati</p>
+              <p class="j-body" data-i18n="j11Body">Led a team of three building a web project for the regency's communications office.</p>
+            </div>
+          </article>
+
+          <article class="d-row" data-era="early" hidden>
+            <div class="d-when">
+              <span class="j-date" data-i18n="j12Date">May – Dec 2021</span>
+            </div>
+            <div class="d-detail">
+              <h3 data-i18n="j12Title">Barista</h3>
+              <p class="j-org" data-i18n="j12Org">Kujira Matcha Pati</p>
+              <p class="j-body" data-i18n="j12Body">Front-of-house drinks and hospitality in Pati, where the iced coffee habit stuck for good.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 4: THE SHELF (3-COL BALANCED) + DROP A NOTE (HIGH-CONTRAST CLOSING CARD) -->
+    <section id="shelf" class="p-section" aria-labelledby="shelf-heading">
+      <div class="wrap">
+        <div class="beat-intro">
+          <h2 class="beat-heading" id="shelf-heading" data-i18n="secShelfTitle">The shelf</h2>
+          <p class="beat-sub" data-i18n="secShelfSub">Degrees, one published paper, certificates, and quick basics.</p>
+        </div>
+
+        <div class="shelf-grid">
+          <div class="shelf-col">
+            <h3 class="shelf-col-head" data-i18n="shelfEduHead">Education</h3>
+            <div class="shelf-item">
+              <span class="shelf-when">2019 – 2023</span>
+              <h4>Universitas Muria Kudus</h4>
+              <p data-i18n="edu1Sub">Bachelor's degree, Information Systems (Sistem Informasi)</p>
+            </div>
+            <div class="shelf-item">
+              <span class="shelf-when" data-i18n="edu2When">Feb – Jul 2023</span>
+              <h4>Bangkit Academy</h4>
+              <p data-i18n="edu2Sub">Alumnus, Machine Learning path</p>
+            </div>
+            <div class="shelf-item">
+              <span class="shelf-when">2016 – 2019</span>
+              <h4>SMA Negeri 1 Juwana</h4>
+              <p data-i18n="edu3Sub">MIPA (science stream)</p>
+            </div>
+          </div>
+
+          <div class="shelf-col">
+            <h3 class="shelf-col-head" data-i18n="shelfPaperHead">Paper &amp; certs</h3>
+            <div class="shelf-item">
+              <h4 class="pub-title">“Pemanfaatan Metode Decision Tree dengan Algoritma C4.5 untuk Prediksi Potensi Kunjungan Wisatawan”</h4>
+              <p data-i18n="pubBody">Published paper using a C4.5 decision tree to predict tourist visits, written during my ML chapter.</p>
+            </div>
+            <div class="shelf-item">
+              <h4>Using Python to Interact with the Operating System</h4>
+              <p data-i18n="cert1Sub">Google IT Automation with Python</p>
+            </div>
+            <div class="shelf-item">
+              <h4>Data &amp; Business Analytics Bootcamp</h4>
+              <p data-i18n="cert2Sub">Certificate of completion</p>
+            </div>
+          </div>
+
+          <div class="shelf-col">
+            <h3 class="shelf-col-head" data-i18n="shelfSpecsHead">Quick specs &amp; languages</h3>
+            <div class="shelf-item">
+              <h4 data-i18n="specLangLabel">Languages</h4>
+              <p data-i18n="specLangVal">Bahasa Indonesia (native) · English (professional working proficiency)</p>
+            </div>
+            <div class="shelf-item">
+              <h4 data-i18n="specBaseLabel">Base</h4>
+              <p data-i18n="specBaseVal">Jakarta Selatan, originally from Pati, Central Java</p>
+            </div>
+            <div class="shelf-item">
+              <h4 data-i18n="specCollabLabel">Working style</h4>
+              <p data-i18n="specCollabVal">Remote-friendly, async-first, happy to jump in for infra talk or small builds</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="p-section contact-section" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div>
+              <h2 class="contact-heading" id="contact-heading" data-i18n="secContactTitle">Drop a note</h2>
+              <p class="contact-sub" data-i18n="secContactSub">Email is fastest. Always up for infra talk, AI side quests, or coffee recs.</p>
+            </div>
+          </div>
+
+          <div class="contact-mail-row">
+            <a class="big-email" href="mailto:hadadkarsa@gmail.com">hadadkarsa@gmail.com</a>
+            <button type="button" class="btn btn-contact-copy" data-copy-email data-i18n="contactCopy">Copy</button>
+          </div>
+
+          <div class="contact-foot-row">
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/hadadkarsa" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/HadadKarsa" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="../index.html"><span aria-hidden="true">←</span> <span data-i18n="contactBack">Back to gateway</span></a>
+            </div>
+            <p class="contact-reply-note" data-i18n="contactReplyNote">Usually replies between deployments and coffee refills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <span>© 2026 Hadad Karsa</span>
+      <span data-i18n="footerLoc">Jakarta Selatan · Pati, Indonesia</span>
+      <a href="../index.html" data-i18n="footerGatewayLink">Gateway</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>
